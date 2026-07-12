@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IFA Digital | Growth Marketing Agency Dubai</title>
+<meta name="description" content="IFA Digital combines strategy, technology, and marketing to build growth systems.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg-primary:#0a0a0f;--bg-secondary:#0f0f16;--bg-card:#13131c;--bg-elevated:#1a1a26;--text-primary:#fff;--text-secondary:#a0a0b8;--text-muted:#6b6b80;--text-dim:#4a4a5e;--accent-primary:#6366f1;--accent-secondary:#a855f7;--accent-gradient:linear-gradient(135deg,#6366f1 0%,#a855f7 100%);--border-color:rgba(255,255,255,0.06);--border-hover:rgba(255,255,255,0.12);--shadow-lg:0 20px 60px rgba(0,0,0,0.5);--radius-sm:8px;--radius-md:12px;--radius-lg:16px;--radius-xl:24px;--transition-fast:0.2s ease;--transition-normal:0.3s ease;--font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;--container-max:1200px;--section-padding:120px}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:var(--font-family);background:var(--bg-primary);color:var(--text-primary);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:rgba(99,102,241,0.3);color:var(--text-primary)}
+::-webkit-scrollbar{width:8px}
+::-webkit-scrollbar-track{background:var(--bg-primary)}
+::-webkit-scrollbar-thumb{background:var(--bg-elevated);border-radius:4px}
+.container{max-width:var(--container-max);margin:0 auto;padding:0 24px}
+@media(min-width:768px){.container{padding:0 48px}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--font-family);font-weight:600;font-size:.875rem;text-decoration:none;border:none;border-radius:var(--radius-md);cursor:pointer;transition:all var(--transition-normal);white-space:nowrap}
+.btn-primary{background:var(--accent-gradient);color:#fff;padding:12px 24px;box-shadow:0 4px 16px rgba(99,102,241,0.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(99,102,241,0.4)}
+.btn-large{padding:16px 32px;font-size:1rem;border-radius:var(--radius-lg)}
+.btn-icon{transition:transform var(--transition-normal)}
+.btn:hover .btn-icon{transform:translateX(4px)}
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(10,10,15,0.7);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--border-color);transition:all var(--transition-normal)}
+.navbar.scrolled{background:rgba(10,10,15,0.95);box-shadow:0 2px 8px rgba(0,0,0,0.3)}
+.nav-container{max-width:var(--container-max);margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between}
+@media(min-width:768px){.nav-container{padding:0 48px}}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text-primary)}
+.logo-icon{width:32px;height:32px;background:var(--accent-gradient);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;font-weight:800}
+.logo-text{font-size:1.25rem;font-weight:800;letter-spacing:-.02em}
+.nav-links{display:none;list-style:none;gap:32px}
+@media(min-width:1024px){.nav-links{display:flex}}
+.nav-link{color:var(--text-secondary);text-decoration:none;font-size:.875rem;font-weight:500;transition:color var(--transition-fast);position:relative}
+.nav-link:hover{color:var(--text-primary)}
+.nav-link::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--accent-gradient);transition:width var(--transition-normal);border-radius:2px}
+.nav-link:hover::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:16px}
+.mobile-toggle{display:flex;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px;z-index:1001}
+.mobile-toggle span{display:block;width:24px;height:2px;background:var(--text-primary);border-radius:2px;transition:all var(--transition-normal)}
+.mobile-toggle.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.mobile-toggle.active span:nth-child(2){opacity:0}
+.mobile-toggle.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+@media(min-width:1024px){.mobile-toggle{display:none}}
+.mobile-menu{position:fixed;top:72px;left:0;right:0;bottom:0;background:rgba(10,10,15,0.98);backdrop-filter:blur(20px);padding:40px 24px;transform:translateX(100%);transition:transform var(--transition-normal);display:flex;flex-direction:column;gap:32px;z-index:999}
+.mobile-menu.active{transform:translateX(0)}
+.mobile-nav-links{list-style:none;display:flex;flex-direction:column;gap:24px}
+.mobile-nav-link{color:var(--text-primary);text-decoration:none;font-size:1.5rem;font-weight:600;transition:color var(--transition-fast)}
+.mobile-nav-link:hover{color:var(--accent-primary)}
+.mobile-cta{width:100%;justify-content:center;padding:16px;font-size:1rem}
+@media(min-width:1024px){.mobile-menu{display:none}}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;padding:120px 24px 80px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.hero-gradient-1{position:absolute;width:600px;height:600px;background:radial-gradient(circle,rgba(99,102,241,0.15) 0%,transparent 70%);top:10%;left:-10%;animation:float 8s ease-in-out infinite}
+.hero-gradient-2{position:absolute;width:500px;height:500px;background:radial-gradient(circle,rgba(168,85,247,0.1) 0%,transparent 70%);bottom:10%;right:-10%;animation:float 10s ease-in-out infinite reverse}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.02) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse at center,black 30%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at center,black 30%,transparent 70%)}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,-30px)}}
+.hero-content{position:relative;z-index:1;max-width:800px;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 20px;background:rgba(99,102,241,0.1);border:1px solid rgba(99,102,241,0.2);border-radius:100px;font-size:.875rem;color:var(--accent-primary);font-weight:500;margin-bottom:32px}
+.badge-dot{width:8px;height:8px;background:var(--accent-primary);border-radius:50%;animation:pulse-dot 2s ease-in-out infinite}
+@keyframes pulse-dot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(0.8)}}
+.hero-title{font-size:clamp(2.5rem,6vw,4.5rem);font-weight:800;line-height:1.1;letter-spacing:-.03em;margin-bottom:24px}
+.gradient-text{background:var(--accent-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-subtitle{font-size:clamp(1rem,2vw,1.25rem);color:var(--text-secondary);max-width:600px;margin:0 auto 40px;line-height:1.7}
+.hero-cta{margin-bottom:64px}
+.hero-trust{opacity:.8}
+.trust-label{font-size:.75rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:.15em;margin-bottom:20px}
+.trust-logos{display:flex;justify-content:center;align-items:center;gap:32px;flex-wrap:wrap}
+.trust-logo{font-size:1.25rem;font-weight:700;color:var(--text-dim);letter-spacing:-.02em}
+.scroll-indicator{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);opacity:.5}
+.scroll-mouse{width:24px;height:40px;border:2px solid var(--text-dim);border-radius:12px;position:relative}
+.scroll-wheel{width:4px;height:8px;background:var(--text-dim);border-radius:2px;position:absolute;top:8px;left:50%;transform:translateX(-50%);animation:scroll-wheel 2s ease-in-out infinite}
+@keyframes scroll-wheel{0%,100%{top:8px;opacity:1}50%{top:20px;opacity:.3}}
+.section-header{text-align:center;max-width:700px;margin:0 auto 64px}
+.section-label{display:inline-block;font-size:.875rem;font-weight:600;color:var(--accent-primary);text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px}
+.section-title{font-size:clamp(1.75rem,4vw,2.75rem);font-weight:800;line-height:1.2;letter-spacing:-.02em}
+.stats-section{padding:80px 0;background:var(--bg-secondary);border-top:1px solid var(--border-color);border-bottom:1px solid var(--border-color)}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:32px;text-align:center}
+.stat-card{padding:32px 24px}
+.stat-number{font-size:3.5rem;font-weight:800;background:var(--accent-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;margin-bottom:8px}
+.stat-label{color:var(--text-secondary);font-size:.875rem;font-weight:500}
+.philosophy-section{padding:var(--section-padding) 0}
+.philosophy-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+@media(max-width:1024px){.philosophy-grid{grid-template-columns:1fr;gap:48px}}
+.philosophy-text{color:var(--text-secondary);font-size:1.0625rem;line-height:1.8;margin-bottom:24px}
+.philosophy-visual{display:flex;justify-content:center}
+.visual-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-xl);padding:48px;text-align:center;max-width:380px;width:100%;position:relative;overflow:hidden}
+.visual-card::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(99,102,241,0.1) 0%,transparent 50%);animation:rotate-glow 10s linear infinite}
+@keyframes rotate-glow{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.visual-icon{color:var(--accent-primary);margin-bottom:24px;position:relative;z-index:1}
+.visual-title{font-size:1.25rem;font-weight:700;margin-bottom:20px;position:relative;z-index:1}
+.visual-badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;position:relative;z-index:1}
+.v-badge{padding:6px 14px;background:var(--bg-elevated);border:1px solid var(--border-color);border-radius:100px;font-size:.75rem;font-weight:500;color:var(--text-secondary)}
+.services-section{padding:var(--section-padding) 0;background:var(--bg-secondary)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}
+.service-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-lg);padding:40px 32px;transition:all var(--transition-normal);position:relative;overflow:hidden}
+.service-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--accent-gradient);transform:scaleX(0);transition:transform var(--transition-normal)}
+.service-card:hover{border-color:var(--border-hover);transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.service-card:hover::before{transform:scaleX(1)}
+.service-icon-wrap{width:56px;height:56px;background:var(--accent-gradient);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;margin-bottom:24px;color:#fff}
+.service-title{font-size:1.25rem;font-weight:700;margin-bottom:12px}
+.service-desc{color:var(--text-secondary);font-size:.9375rem;line-height:1.7;margin-bottom:24px}
+.service-link{color:var(--accent-primary);text-decoration:none;font-weight:600;font-size:.875rem;display:inline-flex;align-items:center;gap:6px;transition:gap var(--transition-fast)}
+.service-link:hover{gap:10px}
+.service-link svg{transition:transform var(--transition-fast)}
+.service-link:hover svg{transform:translateX(4px)}
+.industries-section{padding:var(--section-padding) 0}
+.industries-wrapper{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-xl);padding:48px;overflow:hidden}
+@media(max-width:768px){.industries-wrapper{padding:24px}}
+.industry-tabs{display:flex;gap:12px;margin-bottom:48px;flex-wrap:wrap}
+.industry-tab{display:flex;align-items:center;gap:8px;padding:12px 24px;background:transparent;border:1px solid var(--border-color);color:var(--text-secondary);border-radius:100px;cursor:pointer;font-family:var(--font-family);font-weight:500;font-size:.9375rem;transition:all var(--transition-fast)}
+.industry-tab:hover{border-color:var(--border-hover);color:var(--text-primary)}
+.industry-tab.active{background:var(--accent-gradient);color:#fff;border-color:transparent;box-shadow:0 4px 16px rgba(99,102,241,0.3)}
+.tab-icon{font-size:1.25rem}
+.industry-panel{display:none;animation:fade-in .4s ease}
+.industry-panel.active{display:block}
+@keyframes fade-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.industry-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media(max-width:1024px){.industry-grid{grid-template-columns:1fr;gap:40px}}
+.industry-heading{font-size:1.75rem;font-weight:700;margin-bottom:16px;line-height:1.3}
+.industry-desc{color:var(--text-secondary);line-height:1.8;margin-bottom:32px}
+.industry-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:640px){.industry-metrics{grid-template-columns:1fr}}
+.i-metric{padding:20px;background:var(--bg-elevated);border-radius:var(--radius-md);border:1px solid var(--border-color);text-align:center}
+.i-metric-value{display:block;font-size:1.5rem;font-weight:700;color:var(--accent-primary);margin-bottom:4px}
+.i-metric-label{font-size:.75rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em}
+.industry-visual{display:flex;justify-content:center}
+.industry-card{background:var(--bg-elevated);border:1px solid var(--border-color);border-radius:var(--radius-xl);padding:48px;text-align:center;max-width:320px;width:100%}
+.industry-card-icon{font-size:4rem;margin-bottom:16px}
+.industry-card-title{font-size:1.125rem;font-weight:700;margin-bottom:16px}
+.industry-card-tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.industry-card-tags span{padding:6px 14px;background:var(--bg-card);border:1px solid var(--border-color);border-radius:100px;font-size:.75rem;font-weight:500;color:var(--text-secondary)}
+.why-section{padding:var(--section-padding) 0;background:var(--bg-secondary)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-bottom:64px}
+.why-card{padding:40px 32px;background:var(--bg-card);border-radius:var(--radius-lg);border:1px solid var(--border-color);transition:all var(--transition-normal)}
+.why-card:hover{border-color:var(--border-hover);transform:translateY(-4px);box-shadow:0 8px 32px rgba(0,0,0,0.4)}
+.why-number{font-size:3rem;font-weight:800;color:var(--text-dim);line-height:1;margin-bottom:20px;opacity:.5}
+.why-title{font-size:1.125rem;font-weight:700;margin-bottom:12px}
+.why-desc{color:var(--text-secondary);font-size:.9375rem;line-height:1.7}
+.why-statement{text-align:center;padding:40px;background:var(--bg-card);border-radius:var(--radius-lg);border:1px solid var(--border-color)}
+.why-statement p{color:var(--text-secondary);font-size:1.125rem;font-style:italic;max-width:700px;margin:0 auto}
+.results-section{padding:var(--section-padding) 0}
+.results-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(350px,1fr));gap:24px}
+@media(max-width:768px){.results-grid{grid-template-columns:1fr}}
+.result-card{background:var(--bg-card);border-radius:var(--radius-xl);overflow:hidden;border:1px solid var(--border-color);transition:all var(--transition-normal)}
+.result-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--border-hover)}
+.result-header{padding:20px 32px;background:var(--bg-elevated);border-bottom:1px solid var(--border-color);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.result-tag{font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--accent-primary)}
+.result-client{color:var(--text-muted);font-size:.875rem;font-weight:500}
+.result-body{padding:32px}
+.result-title{font-size:1.25rem;font-weight:700;margin-bottom:12px;line-height:1.4}
+.result-desc{color:var(--text-secondary);font-size:.9375rem;line-height:1.7;margin-bottom:32px}
+.result-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:480px){.result-metrics{grid-template-columns:1fr}}
+.r-metric{text-align:center;padding:16px;background:var(--bg-elevated);border-radius:var(--radius-md);border:1px solid var(--border-color)}
+.r-metric-value{display:block;font-size:1.125rem;font-weight:700;color:var(--accent-primary);margin-bottom:4px}
+.r-metric-label{font-size:.6875rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em}
+.clients-section{padding:80px 0;background:var(--bg-secondary);border-top:1px solid var(--border-color);border-bottom:1px solid var(--border-color);overflow:hidden}
+.clients-marquee{position:relative;overflow:hidden}
+.clients-marquee::before,.clients-marquee::after{content:'';position:absolute;top:0;bottom:0;width:150px;z-index:2;pointer-events:none}
+.clients-marquee::before{left:0;background:linear-gradient(to right,var(--bg-secondary),transparent)}
+.clients-marquee::after{right:0;background:linear-gradient(to left,var(--bg-secondary),transparent)}
+.clients-track{display:flex;gap:24px;animation:marquee 30s linear infinite;width:max-content}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.client-logo-item{flex-shrink:0;padding:16px 32px;background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-md);font-weight:700;color:var(--text-secondary);font-size:.875rem;text-align:center;min-width:140px;transition:all var(--transition-fast)}
+.client-logo-item:hover{border-color:var(--border-hover);color:var(--text-primary)}
+.cta-section{padding:var(--section-padding) 0;position:relative;overflow:hidden;text-align:center}
+.cta-bg{position:absolute;inset:0;pointer-events:none}
+.cta-gradient{position:absolute;width:800px;height:800px;background:radial-gradient(circle,rgba(99,102,241,0.1) 0%,transparent 60%);top:50%;left:50%;transform:translate(-50%,-50%)}
+.cta-content{position:relative;z-index:1;max-width:700px;margin:0 auto}
+.cta-title{font-size:clamp(2rem,4vw,3rem);font-weight:800;margin-bottom:24px;line-height:1.2}
+.cta-desc{color:var(--text-secondary);font-size:1.125rem;line-height:1.7;margin-bottom:40px}
+.footer{border-top:1px solid var(--border-color);padding:80px 0 32px;background:var(--bg-secondary)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:64px;margin-bottom:64px}
+@media(max-width:1024px){.footer-grid{grid-template-columns:1fr 1fr;gap:48px}}
+@media(max-width:640px){.footer-grid{grid-template-columns:1fr;gap:32px}}
+.footer-brand .logo{margin-bottom:16px}
+.footer-desc{color:var(--text-secondary);font-size:.875rem;line-height:1.7;max-width:300px}
+.footer-title{font-size:.875rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:24px;color:var(--text-primary)}
+.footer-links{list-style:none}
+.footer-links li{margin-bottom:12px}
+.footer-links a{color:var(--text-secondary);text-decoration:none;font-size:.875rem;transition:color var(--transition-fast)}
+.footer-links a:hover{color:var(--text-primary)}
+.footer-bottom{padding-top:32px;border-top:1px solid var(--border-color);display:flex;justify-content:space-between;align-items:center;color:var(--text-muted);font-size:.875rem;flex-wrap:wrap;gap:16px}
+@media(max-width:640px){.footer-bottom{flex-direction:column;text-align:center}}
+.back-to-top{position:fixed;bottom:32px;right:32px;width:48px;height:48px;background:var(--bg-elevated);border:1px solid var(--border-color);border-radius:50%;color:var(--text-primary);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(20px);transition:all var(--transition-normal);z-index:999}
+.back-to-top.visible{opacity:1;visibility:visible;transform:translateY(0)}
+.back-to-top:hover{background:var(--accent-gradient);border-color:transparent;box-shadow:0 0 40px rgba(99,102,241,0.15);transform:translateY(-4px)}
+[data-animate]{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+[data-animate].visible{opacity:1;transform:translateY(0)}
+[data-animate="fade-right"]{transform:translateX(-30px)}
+[data-animate="fade-right"].visible{transform:translateX(0)}
+[data-animate="fade-left"]{transform:translateX(30px)}
+[data-animate="fade-left"].visible{transform:translateX(0)}
+[data-delay="100"]{transition-delay:.1s}[data-delay="200"]{transition-delay:.2s}[data-delay="300"]{transition-delay:.3s}[data-delay="400"]{transition-delay:.4s}
+@media(max-width:768px){:root{--section-padding:80px}.hero{padding:100px 16px 60px}.hero-title{font-size:2.25rem}.stats-grid{grid-template-columns:1fr;gap:16px}.stat-number{font-size:2.5rem}.philosophy-grid{gap:32px}.visual-card{padding:32px 24px}.services-grid{grid-template-columns:1fr}.industries-wrapper{padding:24px 16px}.industry-tabs{gap:8px}.industry-tab{padding:10px 16px;font-size:.875rem}.industry-metrics{grid-template-columns:1fr}.why-grid{grid-template-columns:1fr}.results-grid{grid-template-columns:1fr}.result-metrics{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr;gap:32px}.footer-bottom{flex-direction:column;text-align:center}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="navbar" id="navbar">
+<div class="nav-container">
+<a href="#" class="logo"><span class="logo-icon">&#9670;</span><span class="logo-text">IFA Digital</span></a>
+<ul class="nav-links"><li><a href="#services" class="nav-link">Services</a></li><li><a href="#industries" class="nav-link">Industries</a></li><li><a href="#results" class="nav-link">Results</a></li><li><a href="#why-us" class="nav-link">Why Us</a></li><li><a href="#contact" class="nav-link">Contact</a></li></ul>
+<div class="nav-actions"><a href="#contact" class="btn btn-primary">Get Started</a><button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button></div>
+</div>
+<div class="mobile-menu" id="mobileMenu">
+<ul class="mobile-nav-links"><li><a href="#services" class="mobile-nav-link">Services</a></li><li><a href="#industries" class="mobile-nav-link">Industries</a></li><li><a href="#results" class="mobile-nav-link">Results</a></li><li><a href="#why-us" class="mobile-nav-link">Why Us</a></li><li><a href="#contact" class="mobile-nav-link">Contact</a></li></ul>
+<a href="#contact" class="btn btn-primary mobile-cta">Get Started</a>
+</div>
+</nav>
+
+<section class="hero" id="hero">
+<div class="hero-bg"><div class="hero-gradient-1"></div><div class="hero-gradient-2"></div><div class="hero-grid"></div></div>
+<div class="hero-content">
+<div class="hero-badge" data-animate="fade-up"><span class="badge-dot"></span>Growth Marketing Agency, Dubai</div>
+<h1 class="hero-title" data-animate="fade-up" data-delay="100">Growth does not happen<br>by accident. It gets <span class="gradient-text">engineered.</span></h1>
+<p class="hero-subtitle" data-animate="fade-up" data-delay="200">IFA Digital combines strategy, technology, and marketing to build growth systems for the UAE's most competitive sectors. Real Estate. Education. Healthcare. Technology.</p>
+<div class="hero-cta" data-animate="fade-up" data-delay="300"><a href="#contact" class="btn btn-large btn-primary">Start Your Growth Engine<svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
+<div class="hero-trust" data-animate="fade-up" data-delay="400"><p class="trust-label">Trusted by 50+ brands across the GCC</p><div class="trust-logos"><div class="trust-logo">MK</div><div class="trust-logo">DW</div><div class="trust-logo">MP</div><div class="trust-logo">ST</div></div></div>
+</div>
+<div class="scroll-indicator"><div class="scroll-mouse"><div class="scroll-wheel"></div></div></div>
+</section>
+
+<section class="stats-section">
+<div class="container">
+<div class="stats-grid">
+<div class="stat-card" data-animate="fade-up"><div class="stat-number" data-count="10000" data-prefix="" data-suffix="+">0+</div><div class="stat-label">Verified Leads Generated</div></div>
+<div class="stat-card" data-animate="fade-up" data-delay="100"><div class="stat-number" data-count="1" data-prefix="AED " data-suffix="B+">AED 0B+</div><div class="stat-label">Client Revenue Influenced</div></div>
+<div class="stat-card" data-animate="fade-up" data-delay="200"><div class="stat-number" data-count="15" data-prefix="" data-suffix="+">0+</div><div class="stat-label">Years Delivering Growth</div></div>
+</div>
+</div>
+</section>
+
+<section class="philosophy-section" id="philosophy">
+<div class="container">
+<div class="section-header" data-animate="fade-up"><span class="section-label">How We Think</span><h2 class="section-title">Most agencies run campaigns. We build machines.</h2></div>
+<div class="philosophy-grid">
+<div class="philosophy-content" data-animate="fade-right">
+<p class="philosophy-text">A campaign has a start date and an end date. A machine runs continuously: generating leads, qualifying them, routing them to sales, and optimising itself based on what converts. That is what we build.</p>
+<p class="philosophy-text">We start with your commercial architecture: CRM, pipeline stages, qualification criteria, and reporting. Only then do we turn on ad spend. Because traffic without infrastructure is just noise.</p>
+<p class="philosophy-text">Our model has been refined over 15 years of delivering growth across the UAE's most competitive verticals.</p>
+</div>
+<div class="philosophy-visual" data-animate="fade-left">
+<div class="visual-card">
+<div class="visual-icon"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/><circle cx="12" cy="12" r="8" stroke-dasharray="4 4"/></svg></div>
+<h3 class="visual-title">Growth System Architecture</h3>
+<div class="visual-badges"><span class="v-badge">Lead Gen</span><span class="v-badge">CRM</span><span class="v-badge">Automation</span><span class="v-badge">Analytics</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="services-section" id="services">
+<div class="container">
+<div class="section-header" data-animate="fade-up"><span class="section-label">What We Build</span><h2 class="section-title">Five capabilities. One system.</h2></div>
+<div class="services-grid">
+<div class="service-card" data-animate="fade-up">
+<div class="service-icon-wrap"><svg class="service-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+<h3 class="service-title">Lead Generation</h3>
+<p class="service-desc">Qualified leads. Not just traffic. Multi-channel campaigns across Google, Meta, LinkedIn and programmatic, engineered to fill your pipeline with verified, sales-ready prospects who match your ICP.</p>
+<a href="#contact" class="service-link">Learn more<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="service-card" data-animate="fade-up" data-delay="100">
+<div class="service-icon-wrap"><svg class="service-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+<h3 class="service-title">CRM Consultancy</h3>
+<p class="service-desc">Your CRM should close deals, not collect dust. HubSpot and Salesforce implementation, migration, automation flows, and lead scoring that turns your CRM into a revenue engine, not an expensive address book.</p>
+<a href="#contact" class="service-link">Learn more<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="service-card" data-animate="fade-up" data-delay="200">
+<div class="service-icon-wrap"><svg class="service-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+<h3 class="service-title">Digital Transformation</h3>
+<p class="service-desc">Modernise or stagnate. We make the choice easy. Workflow automation, system integration, AI adoption, and process re-engineering that eliminates bottlenecks and unlocks scale across your organisation.</p>
+<a href="#contact" class="service-link">Learn more<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="service-card" data-animate="fade-up" data-delay="300">
+<div class="service-icon-wrap"><svg class="service-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10M12 20V4M6 20v-6"/></svg></div>
+<h3 class="service-title">Marketing Services</h3>
+<p class="service-desc">Strategy-led creative that converts. SEO, content marketing, social media management, and performance creative, all tied back to pipeline metrics, not vanity numbers.</p>
+<a href="#contact" class="service-link">Learn more<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="service-card" data-animate="fade-up" data-delay="400">
+<div class="service-icon-wrap"><svg class="service-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+<h3 class="service-title">Web Presence</h3>
+<p class="service-desc">Your website should be your hardest-working salesperson. Conversion-optimised websites, landing pages, and digital experiences built to capture, qualify, and convert, not just look good in a portfolio.</p>
+<a href="#contact" class="service-link">Learn more<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="industries-section" id="industries">
+<div class="container">
+<div class="section-header" data-animate="fade-up"><span class="section-label">Who We Serve</span><h2 class="section-title">We speak the language of your market.</h2></div>
+<div class="industries-wrapper" data-animate="fade-up">
+<div class="industry-tabs">
+<button class="industry-tab active" data-tab="real-estate"><span class="tab-icon">&#127970;</span>Real Estate</button>
+<button class="industry-tab" data-tab="education"><span class="tab-icon">&#127891;</span>Education</button>
+<button class="industry-tab" data-tab="healthcare"><span class="tab-icon">&#127973;</span>Healthcare</button>
+<button class="industry-tab" data-tab="technology"><span class="tab-icon">&#128187;</span>Technology</button>
+</div>
+<div class="industry-content">
+<div class="industry-panel active" id="real-estate">
+<div class="industry-grid">
+<div class="industry-info">
+<h3 class="industry-heading">Sell units before the paint dries.</h3>
+<p class="industry-desc">From off-plan launches to lease-up campaigns, we generate qualified buyer and tenant leads for developers, brokers, and property managers across the GCC. Our system handles targeting, qualification, and CRM routing, so your sales team only speaks to serious buyers.</p>
+<div class="industry-metrics"><div class="i-metric"><span class="i-metric-value">330+</span><span class="i-metric-label">Leads/Month</span></div><div class="i-metric"><span class="i-metric-value">AED 135</span><span class="i-metric-label">Cost Per Lead</span></div><div class="i-metric"><span class="i-metric-value">15</span><span class="i-metric-label">Sales/Campaign</span></div></div>
+</div>
+<div class="industry-visual"><div class="industry-card"><div class="industry-card-icon">&#127970;</div><div class="industry-card-title">Real Estate Growth</div><div class="industry-card-tags"><span>Off-Plan</span><span>Lease-Up</span><span>CRM</span></div></div></div>
+</div>
+</div>
+<div class="industry-panel" id="education">
+<div class="industry-grid">
+<div class="industry-info">
+<h3 class="industry-heading">Fill every seat with the right student.</h3>
+<p class="industry-desc">From program launches to enrollment drives, we connect universities and EdTech platforms with qualified applicants. Our systems handle inquiry management, nurturing sequences, and application tracking to maximize enrollment rates.</p>
+<div class="industry-metrics"><div class="i-metric"><span class="i-metric-value">3x</span><span class="i-metric-label">Lead Increase</span></div><div class="i-metric"><span class="i-metric-value">6 Weeks</span><span class="i-metric-label">To Results</span></div><div class="i-metric"><span class="i-metric-value">Online MBA</span><span class="i-metric-label">Program</span></div></div>
+</div>
+<div class="industry-visual"><div class="industry-card"><div class="industry-card-icon">&#127891;</div><div class="industry-card-title">Education Growth</div><div class="industry-card-tags"><span>Enrollment</span><span>Nurturing</span><span>Tracking</span></div></div></div>
+</div>
+</div>
+<div class="industry-panel" id="healthcare">
+<div class="industry-grid">
+<div class="industry-info">
+<h3 class="industry-heading">Connect patients with care that matters.</h3>
+<p class="industry-desc">We help hospitals, clinics, and healthcare providers reach patients who need their services. Compliant, ethical lead generation that respects patient privacy while filling your appointment books.</p>
+<div class="industry-metrics"><div class="i-metric"><span class="i-metric-value">200+</span><span class="i-metric-label">Appointments/Month</span></div><div class="i-metric"><span class="i-metric-value">AED 85</span><span class="i-metric-label">Cost Per Lead</span></div><div class="i-metric"><span class="i-metric-value">4.2x</span><span class="i-metric-label">ROAS</span></div></div>
+</div>
+<div class="industry-visual"><div class="industry-card"><div class="industry-card-icon">&#127973;</div><div class="industry-card-title">Healthcare Growth</div><div class="industry-card-tags"><span>Compliant</span><span>Ethical</span><span>Privacy</span></div></div></div>
+</div>
+</div>
+<div class="industry-panel" id="technology">
+<div class="industry-grid">
+<div class="industry-info">
+<h3 class="industry-heading">Scale from startup to market leader.</h3>
+<p class="industry-desc">B2B SaaS and tech companies need predictable pipeline growth. We build demand generation systems that attract enterprise prospects, nurture them through complex sales cycles, and deliver SQLs that close.</p>
+<div class="industry-metrics"><div class="i-metric"><span class="i-metric-value">150+</span><span class="i-metric-label">SQLs/Month</span></div><div class="i-metric"><span class="i-metric-value">AED 450</span><span class="i-metric-label">Cost Per SQL</span></div><div class="i-metric"><span class="i-metric-value">28%</span><span class="i-metric-label">Conversion Rate</span></div></div>
+</div>
+<div class="industry-visual"><div class="industry-card"><div class="industry-card-icon">&#128187;</div><div class="industry-card-title">Tech Growth</div><div class="industry-card-tags"><span>B2B SaaS</span><span>Demand Gen</span><span>SQLs</span></div></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="why-section" id="why-us">
+<div class="container">
+<div class="section-header" data-animate="fade-up"><span class="section-label">Why Us</span><h2 class="section-title">Four things most agencies can not offer.</h2></div>
+<div class="why-grid">
+<div class="why-card" data-animate="fade-up"><div class="why-number">01</div><h3 class="why-title">Full-Stack Execution</h3><p class="why-desc">Strategy, creative, media buying, CRM, and analytics, all under one roof. No agency daisy chains. No finger-pointing between vendors.</p></div>
+<div class="why-card" data-animate="fade-up" data-delay="100"><div class="why-number">02</div><h3 class="why-title">Performance Accountability</h3><p class="why-desc">We tie every dirham of spend to a business outcome. If it can not be measured against revenue, we do not recommend it.</p></div>
+<div class="why-card" data-animate="fade-up" data-delay="200"><div class="why-number">03</div><h3 class="why-title">Sector Intelligence</h3><p class="why-desc">15+ years of data across real estate, education, healthcare, and tech. We do not guess what works in your industry. We know.</p></div>
+<div class="why-card" data-animate="fade-up" data-delay="300"><div class="why-number">04</div><h3 class="why-title">AI-Powered, Human-Led</h3><p class="why-desc">We deploy AI for speed and scale: predictive lead scoring, automated workflows, intelligent content. But every strategy is built by humans who understand your market.</p></div>
+</div>
+<div class="why-statement" data-animate="fade-up"><p>We do not do pitches with projections. We show you what we have already done, with real clients, real numbers, and real revenue impact.</p></div>
+</div>
+</section>
+
+<section class="results-section" id="results">
+<div class="container">
+<div class="section-header" data-animate="fade-up"><span class="section-label">Results</span><h2 class="section-title">We do not do pitches with projections. We show you what we have already done.</h2></div>
+<div class="results-grid">
+<div class="result-card" data-animate="fade-up">
+<div class="result-header"><span class="result-tag">Real Estate</span><span class="result-client">MSK Real Estate Brokers</span></div>
+<div class="result-body">
+<h3 class="result-title">330+ qualified leads per month for a premium off-plan launch in Dubai</h3>
+<p class="result-desc">Multi-channel campaign targeting high-intent buyers across Google, Meta, and LinkedIn with automated CRM routing and lead scoring.</p>
+<div class="result-metrics"><div class="r-metric"><span class="r-metric-value">330+</span><span class="r-metric-label">Leads Per Month</span></div><div class="r-metric"><span class="r-metric-value">AED 135</span><span class="r-metric-label">Cost Per Lead</span></div><div class="r-metric"><span class="r-metric-value">Q1</span><span class="r-metric-label">Campaign Window</span></div></div>
+</div>
+</div>
+<div class="result-card" data-animate="fade-up" data-delay="100">
+<div class="result-header"><span class="result-tag">Real Estate</span><span class="result-client">DWTN Residences</span></div>
+<div class="result-body">
+<h3 class="result-title">120-150 verified leads per month across two luxury Dubai developments</h3>
+<p class="result-desc">Short-form video ads and precision targeting for luxury property buyers, with integrated qualification workflows.</p>
+<div class="result-metrics"><div class="r-metric"><span class="r-metric-value">120-150</span><span class="r-metric-label">Verified Leads/Month</span></div><div class="r-metric"><span class="r-metric-value">2</span><span class="r-metric-label">Projects Managed</span></div><div class="r-metric"><span class="r-metric-value">Short-Form</span><span class="r-metric-label">Primary Format</span></div></div>
+</div>
+</div>
+<div class="result-card" data-animate="fade-up" data-delay="200">
+<div class="result-header"><span class="result-tag">Education</span><span class="result-client">Manipal University Dubai</span></div>
+<div class="result-body">
+<h3 class="result-title">3x increase in quality leads in 6 weeks for an Online MBA program</h3>
+<p class="result-desc">Complete funnel rebuild with landing page optimization, automated nurturing sequences, and CRM integration.</p>
+<div class="result-metrics"><div class="r-metric"><span class="r-metric-value">3x</span><span class="r-metric-label">Lead Volume Increase</span></div><div class="r-metric"><span class="r-metric-value">6 Weeks</span><span class="r-metric-label">To Achieve Result</span></div><div class="r-metric"><span class="r-metric-value">Online MBA</span><span class="r-metric-label">Program</span></div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="clients-section">
+<div class="container">
+<div class="section-header" data-animate="fade-up"><h2 class="section-title" style="font-size:1.5rem">Brands That Have Trusted Us</h2></div>
+<div class="clients-marquee" data-animate="fade-up">
+<div class="clients-track">
+<div class="client-logo-item">Estavo</div><div class="client-logo-item">MOCS</div><div class="client-logo-item">Gulf</div><div class="client-logo-item">HUMD</div>
+<div class="client-logo-item">Manipal</div><div class="client-logo-item">Nesta</div><div class="client-logo-item">Unified Microsystems</div><div class="client-logo-item">Index</div>
+<div class="client-logo-item">Gulf Infra</div><div class="client-logo-item">Spring Cleaning</div><div class="client-logo-item">BizBull</div><div class="client-logo-item">Evolve</div>
+<div class="client-logo-item">CleanKart</div><div class="client-logo-item">First Idea</div><div class="client-logo-item">Trizent</div><div class="client-logo-item">Paperline</div>
+<div class="client-logo-item">Estavo</div><div class="client-logo-item">MOCS</div><div class="client-logo-item">Gulf</div><div class="client-logo-item">HUMD</div>
+<div class="client-logo-item">Manipal</div><div class="client-logo-item">Nesta</div><div class="client-logo-item">Unified Microsystems</div><div class="client-logo-item">Index</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="cta-section" id="contact">
+<div class="cta-bg"><div class="cta-gradient"></div></div>
+<div class="container">
+<div class="cta-content" data-animate="fade-up">
+<h2 class="cta-title">Your growth has a system. We build it.</h2>
+<p class="cta-desc">Whether you need leads, a CRM, digital transformation, or a web presence that converts, IFA Digital builds the infrastructure that makes it happen. Consistently.</p>
+<a href="mailto:hello@ifadigital.online" class="btn btn-large btn-primary">Book a Strategy Call<svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand"><a href="#" class="logo"><span class="logo-icon">&#9670;</span><span class="logo-text">IFA Digital</span></a><p class="footer-desc">Growth Marketing Agency based in Dubai, serving brands across the GCC with strategy, technology, and performance marketing.</p></div>
+<div class="footer-column"><h4 class="footer-title">Services</h4><ul class="footer-links"><li><a href="#services">Lead Generation</a></li><li><a href="#services">CRM Consultancy</a></li><li><a href="#services">Digital Transformation</a></li><li><a href="#services">Marketing Services</a></li><li><a href="#services">Web Presence</a></li></ul></div>
+<div class="footer-column"><h4 class="footer-title">Company</h4><ul class="footer-links"><li><a href="#">About Us</a></li><li><a href="#results">Case Studies</a></li><li><a href="#">Careers</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div class="footer-column"><h4 class="footer-title">Connect</h4><ul class="footer-links"><li><a href="#" target="_blank">LinkedIn</a></li><li><a href="#" target="_blank">Twitter</a></li><li><a href="#" target="_blank">Instagram</a></li><li><a href="mailto:hello@ifadigital.online">hello@ifadigital.online</a></li></ul></div>
+</div>
+<div class="footer-bottom"><p>&copy; 2024 IFA Digital. All rights reserved.</p><p>Dubai, United Arab Emirates</p></div>
+</div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg></button>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+const navbar=document.getElementById('navbar');
+function handleNavbarScroll(){window.pageYOffset>50?navbar.classList.add('scrolled'):navbar.classList.remove('scrolled')}
+window.addEventListener('scroll',handleNavbarScroll,{passive:true});handleNavbarScroll();
+const mobileToggle=document.getElementById('mobileToggle');const mobileMenu=document.getElementById('mobileMenu');const mobileNavLinks=document.querySelectorAll('.mobile-nav-link');
+function toggleMobileMenu(){mobileToggle.classList.toggle('active');mobileMenu.classList.toggle('active');document.body.style.overflow=mobileMenu.classList.contains('active')?'hidden':''}
+if(mobileToggle){mobileToggle.addEventListener('click',toggleMobileMenu)}
+mobileNavLinks.forEach(link=>{link.addEventListener('click',()=>{if(mobileMenu.classList.contains('active'))toggleMobileMenu()})});
+document.addEventListener('click',e=>{if(mobileMenu.classList.contains('active')&&!mobileMenu.contains(e.target)&&!mobileToggle.contains(e.target))toggleMobileMenu()});
+document.querySelectorAll('a[href^="#"]').forEach(anchor=>{anchor.addEventListener('click',function(e){const href=this.getAttribute('href');if(href==='#')return;const target=document.querySelector(href);if(target){e.preventDefault();const offsetTop=target.getBoundingClientRect().top+window.pageYOffset-80;window.scrollTo({top:offsetTop,behavior:'smooth'})}})});
+const animateElements=document.querySelectorAll('[data-animate]');
+const animationObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');animationObserver.unobserve(entry.target)}})},{root:null,rootMargin:'0px 0px -80px 0px',threshold:0.1});
+animateElements.forEach(el=>animationObserver.observe(el));
+const statNumbers=document.querySelectorAll('.stat-number');let countersAnimated=false;
+function animateCounter(element){const target=parseInt(element.getAttribute('data-count'))||0;const prefix=element.getAttribute('data-prefix')||'';const suffix=element.getAttribute('data-suffix')||'';const duration=2000;const startTime=performance.now();function updateCounter(currentTime){const elapsed=currentTime-startTime;const progress=Math.min(elapsed/duration,1);const easeOut=1-Math.pow(1-progress,3);const current=Math.floor(easeOut*target);element.textContent=prefix+current.toLocaleString()+suffix;if(progress<1){requestAnimationFrame(updateCounter)}else{element.textContent=prefix+target.toLocaleString()+suffix}}requestAnimationFrame(updateCounter)}
+const statsSection=document.querySelector('.stats-section');
+if(statsSection){const statsObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting&&!countersAnimated){countersAnimated=true;statNumbers.forEach(stat=>animateCounter(stat));statsObserver.disconnect()}})},{threshold:0.5});statsObserver.observe(statsSection)}
+const industryTabs=document.querySelectorAll('.industry-tab');const industryPanels=document.querySelectorAll('.industry-panel');
+industryTabs.forEach(tab=>{tab.addEventListener('click',function(){const targetTab=this.getAttribute('data-tab');industryTabs.forEach(t=>t.classList.remove('active'));this.classList.add('active');industryPanels.forEach(panel=>{panel.classList.remove('active');panel.style.display='none'});const targetPanel=document.getElementById(targetTab);if(targetPanel){targetPanel.style.display='block';targetPanel.offsetHeight;targetPanel.classList.add('active')}})});
+const backToTop=document.getElementById('backToTop');
+function toggleBackToTop(){window.pageYOffset>500?backToTop.classList.add('visible'):backToTop.classList.remove('visible')}
+window.addEventListener('scroll',toggleBackToTop,{passive:true});
+if(backToTop){backToTop.addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'})})}
+const heroGradient1=document.querySelector('.hero-gradient-1');const heroGradient2=document.querySelector('.hero-gradient-2');let ticking=false;
+function updateParallax(){const scrollY=window.pageYOffset;if(heroGradient1)heroGradient1.style.transform=`translate(${scrollY*0.02}px,${-scrollY*0.03}px)`;if(heroGradient2)heroGradient2.style.transform=`translate(${-scrollY*0.02}px,${scrollY*0.02}px)`;ticking=false}
+window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(updateParallax);ticking=true}},{passive:true});
+const sections=document.querySelectorAll('section[id]');const navLinks=document.querySelectorAll('.nav-link');
+function highlightNavLink(){const scrollPos=window.pageYOffset+100;sections.forEach(section=>{const sectionTop=section.offsetTop;const sectionHeight=section.offsetHeight;const sectionId=section.getAttribute('id');if(scrollPos>=sectionTop&&scrollPos<sectionTop+sectionHeight){navLinks.forEach(link=>{link.classList.remove('active');if(link.getAttribute('href')==='#'+sectionId)link.classList.add('active')})}})}
+window.addEventListener('scroll',highlightNavLink,{passive:true});
+const tiltCards=document.querySelectorAll('.service-card,.result-card,.why-card');
+tiltCards.forEach(card=>{card.addEventListener('mousemove',function(e){const rect=this.getBoundingClientRect();const x=e.clientX-rect.left;const y=e.clientY-rect.top;const centerX=rect.width/2;const centerY=rect.height/2;const rotateX=(y-centerY)/20;const rotateY=(centerX-x)/20;this.style.transform=`perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`});card.addEventListener('mouseleave',function(){this.style.transform=''})});
+const magneticButtons=document.querySelectorAll('.btn-primary');
+magneticButtons.forEach(button=>{button.addEventListener('mousemove',function(e){const rect=this.getBoundingClientRect();const x=e.clientX-rect.left-rect.width/2;const y=e.clientY-rect.top-rect.height/2;this.style.transform=`translate(${x*0.15}px,${y*0.15}px)`});button.addEventListener('mouseleave',function(){this.style.transform=''})});
+if(window.matchMedia('(pointer: fine)').matches){const cursorGlow=document.createElement('div');cursorGlow.className='cursor-glow';cursorGlow.style.cssText='position:fixed;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(99,102,241,0.08) 0%,transparent 70%);pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:opacity 0.3s ease;opacity:0;';document.body.appendChild(cursorGlow);let cursorX=0,cursorY=0,glowX=0,glowY=0;document.addEventListener('mousemove',e=>{cursorX=e.clientX;cursorY=e.clientY;cursorGlow.style.opacity='1'});document.addEventListener('mouseleave',()=>{cursorGlow.style.opacity='0'});function animateCursor(){glowX+=(cursorX-glowX)*0.1;glowY+=(cursorY-glowY)*0.1;cursorGlow.style.left=glowX+'px';cursorGlow.style.top=glowY+'px';requestAnimationFrame(animateCursor)}animateCursor()}
+console.log('%c IFA Digital ','background:linear-gradient(135deg,#6366f1,#a855f7);color:white;font-size:24px;font-weight:bold;padding:10px 20px;border-radius:8px;');console.log('%c Growth Marketing Agency - Dubai ','color:#a0a0b8;font-size:14px;');
+});
+</script>
+</body>
+</html>
